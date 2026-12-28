@@ -1,4 +1,4 @@
-# Jonathan Neto · NozuTech
+# Jotadev · NozuTech
 
 Desarrollador freelance en Madrid. Hago aplicaciones web, sistemas de gestión y automatizaciones, desde la base de datos hasta dejarlos en producción.
 
